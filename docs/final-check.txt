@@ -1,0 +1,6 @@
+$ python run_experiment.py && wc -l results.csv && test -f light_response.png
+run 1: 0->343.2+/-2.2, 45->539.8+/-1.6, 90->640.4+/-2.2, 135->701.6+/-1.5, 180->743.4+/-2.1
+run 2: 0->342.0+/-2.3, 45->540.4+/-1.1, 90->642.0+/-3.7, 135->701.8+/-1.8, 180->743.2+/-4.0
+50 rows -> results.csv; plot -> light_response.png
+51 results.csv
+light_response.png present

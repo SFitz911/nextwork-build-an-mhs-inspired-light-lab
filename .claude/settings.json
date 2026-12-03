@@ -1,0 +1,6 @@
+{
+  "permissions": {
+    "allow": ["Bash(python run_experiment.py)"],
+    "defaultMode": "default"
+  }
+}

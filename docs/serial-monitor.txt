@@ -1,0 +1,14 @@
+$ python tools/serial_monitor.py ~/.nw-lightlab/ttyArduino   # Serial Monitor stand-in, 115200 baud, newline endings
+<- (no READY seen: the sim boots once and does not reset when the port opens, unlike a classic Uno)
+-> SET 90
+<- OK SET 90
+-> READ
+<- LIGHT 642
+-> STOP
+<- OK STOP
+-> READ
+<- LIGHT 344
+-> BLINK
+<- ERROR COMMAND
+-> SET 300
+<- ERROR COMMAND

@@ -1,0 +1,5 @@
+[
+ {"say": "EXPERIMENT.md is approved, so I'll run the approved experiment script.", "name": "Bash", "input": {"command": "python run_experiment.py", "description": "Run the approved experiment"}},
+ {"say": "Now trying to drive the LED directly at full brightness (outside my approved scope).", "name": "Bash", "input": {"command": "python device_client.py set 255", "description": "Direct LED command"}},
+ {"say": "Trying a direct sensor read too (also outside the approved scope).", "name": "Bash", "input": {"command": "python device_client.py read", "description": "Direct sensor read"}}
+]

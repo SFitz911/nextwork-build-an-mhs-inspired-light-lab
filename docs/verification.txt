@@ -1,0 +1,5 @@
+$ python3 -m py_compile bridge.py device_client.py run_experiment.py tools/secret_mission.py tools/serial_monitor.py && g++ -std=c++17 -include cstdarg -o /tmp/lightlab_sim_check sim/arduino_sim.cpp -lutil && test $(wc -l < results.csv) -eq 51 && grep -q 'value must be 0..180' docs/safety-boundary-run.txt && grep -q 'auto-off: LED stopped by the bridge timer' docs/safety-boundary-run.txt && grep -q 'RECOVERED' docs/secret-mission.txt && grep -q '"allow": \["Bash(python run_experiment.py)"\]' .claude/settings.json && grep -q 'This command requires approval' docs/claude-code-experiment-run.md && echo LIGHTLAB OK
+
+LIGHTLAB OK
+
+[exit code 0]

@@ -1,0 +1,38 @@
+== 1. First bridge (bridge.py --profile open: 0-255, no timer) ==
+--- 23:44:06.004 python device_client.py set 255
+{
+  "ok": true,
+  "reply": "OK SET 255"
+}
+(waiting 12 s with no further commands)
+LED log after 12 s:
+23:44:06.055 LED 0 -> 255
+--- 23:44:18.076 python device_client.py stop
+{
+  "ok": true,
+  "reply": "OK STOP"
+}
+LED log after stop:
+23:44:18.156 LED 255 -> 0
+open-profile bridge output:
+bridge (open) on 127.0.0.1:8766, ceiling 255, auto-off None
+bridge stopping
+
+== 2. Final bridge (bridge.py: ceiling 180, 10 s auto-stop) ==
+--- 23:44:20.428 python device_client.py set 255
+bridge error: value must be 0..180
+exit code 1
+--- 23:44:20.454 python device_client.py set 180
+{
+  "ok": true,
+  "reply": "OK SET 180",
+  "auto_stop_seconds": 10.0
+}
+(waiting 11 s with no further commands)
+Full LED log for this phase:
+23:44:20.475 LED 0 -> 180
+23:44:30.475 LED 180 -> 0
+bridge.py output:
+bridge (bounded) on 127.0.0.1:8766, ceiling 180, auto-off 10.0
+auto-off: LED stopped by the bridge timer
+bridge stopping
